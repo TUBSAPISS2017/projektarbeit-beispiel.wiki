@@ -15,3 +15,5 @@
 **A05:** Nachdem das Kit zurückgegeben wurde, muss der Studierende gelöscht werden.(_Paul Frost_)
 
 **A06:** Die verliehenen Kits sollen einsehbar sein. Gleichzeitig sollen die registrierten Daten der Studierenden angezeigt werden.(_Paul Frost_)
+
+![UseCaseDiagramm](images/usecase.png)
