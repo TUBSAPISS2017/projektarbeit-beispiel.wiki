@@ -1,6 +1,6 @@
 Willkommen im Wiki des Beispiel-Repositorys, projektarbeit-beispiel
 
-Mit diesen Befehlen kann das Wiki geklont und mit Bildern erweitert werden:
+Mit diesen Befehlen kann ein Wiki eines Repositories geklont und mit Bildern erweitert werden:
 
 1. Wiki klonen `git clone https://github.com/TUBSAPISS2017/REPOSITORY-NAME.wiki.git`
 2. In dem Ordner REPOSITORY-NAME.wiki einen Ordner `images` erstellen
