@@ -1,0 +1,1 @@
+_So könnte der Zeitplan aussehen_
