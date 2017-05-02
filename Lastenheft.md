@@ -10,7 +10,7 @@
 
 **A03:** Beim Ausleihvorgang soll die ID des Arduino-Kits mit dem Studierenden verknüpft werden. (_Paul Frost_)
 
-**A04:** Während des Benutzung, sollen Studierende die Möglichkeit haben defekte Bauteile zu melden.(_Paul Frost_)
+**A04:** Während der Benutzung sollen Studierende die Möglichkeit haben defekte Bauteile zu melden.(_Paul Frost_)
 
 **A05:** Nachdem das Kit zurückgegeben wurde, muss der Studierende gelöscht werden.(_Paul Frost_)
 
