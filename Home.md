@@ -14,5 +14,5 @@ Mit diesen Befehlen kann ein Wiki eines Repositories geklont und mit Bildern erw
 Hier findet ihr beispielhaft die Dokumentation für ein Projekt.
 Das Wiki beinhaltet aktuell: 
 * Anforderungen für das Lastenheft 
-* Usecase Diagramme
+* Usecase-Diagramme
 * Prozessmodell
