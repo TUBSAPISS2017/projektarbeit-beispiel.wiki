@@ -11,7 +11,8 @@ Mit diesen Befehlen kann ein Wiki eines Repositories geklont und mit Bildern erw
 5. Bilder hinzufügen `git add images/BILD-NAME`
 6. Bilder speichern `git commit -m "BILD-NAME hinzugefügt"`
 7. Bilder hochladen `git push`
-8. Bilder in md Datei über einen Texteditor direkt im Text einbinden `![images/BILD-NAME](images/BILD-NAME)`
+8. Bilder in md Datei über einen Texteditor direkt im Text einbinden `![alternativer Text](images/BILD-NAME)`
+
 
 Hier findet ihr beispielhaft die Dokumentation für ein Projekt.
 Das Wiki beinhaltet aktuell: 
