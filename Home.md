@@ -13,6 +13,8 @@ Mit diesen Befehlen kann ein Wiki eines Repositories geklont und mit Bildern erw
 7. Bilder hochladen `git push`
 8. Bilder in md Datei über einen Texteditor direkt im Text einbinden `![alternativer Text](images/BILD-NAME)`
 
+   _Der alternative Text wird angezeigt, falls das Bild nicht geladen werden kann._
+
 
 Hier findet ihr beispielhaft die Dokumentation für ein Projekt.
 Das Wiki beinhaltet aktuell: 
