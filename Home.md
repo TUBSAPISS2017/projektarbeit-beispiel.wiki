@@ -6,6 +6,8 @@ Mit diesen Befehlen kann ein Wiki eines Repositories geklont und mit Bildern erw
    
    _Wenn das Wiki bereits auf dem eigenen Rechner existiert, ist dieser Schritt nicht erforderlich._
 2. In dem Ordner REPOSITORY-NAME.wiki einen Ordner `images` erstellen
+
+   _Andere Ordner oder Dateinamen sind möglich, sollten aber keine Leerzeichen enthalten!_
 3. Bilder in den Ordner images kopieren
 4. Konsole öffnen und in den REPOSITORY-NAME Ordner wechseln `cd PFAD-REPOSITORY-ORDNER`
 5. Bilder hinzufügen `git add images/BILD-NAME`
