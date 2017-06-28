@@ -33,3 +33,6 @@ Erweiterung | Keine
 Alternative | Manuelle Eingabe der Daten
 
 ## Funktionsspezifikation
+
+### zu F010 (_Paul Frost_):
+![Aktivitätsdiagramm zu F010](images/F010.jpg)
