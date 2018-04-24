@@ -24,6 +24,3 @@ Das Wiki beinhaltet aktuell:
 * Usecase-Diagramme
 * Prozessmodell
 
-***
-
-Test
